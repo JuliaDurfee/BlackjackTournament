@@ -54,8 +54,8 @@ always loses, and a natural 21 against a 3-card 21 is a tie.
 
 | Strategy | Avg reward per hand |
 |---|---|
-| Hit below 17 (baseline) | -0.065 |
-| DP | -0.010 |
-| RL (10M training hands) | -0.011 |
+| Hit below 17 (baseline) | -0.0666 |
+| DP | -0.0110 |
+| RL (10M training hands) | -0.0112 |
 
 The RL and DP tables agree on about 95% of cells.

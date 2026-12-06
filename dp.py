@@ -39,7 +39,7 @@ def estimate_bucket_probs(n_hands=300_000, seed=7):
 
     for _ in range(n_hands):
         # Look at the deck BEFORE the hand is dealt
-        cards = env.shoe.cards
+        cards = env.shoe.cards.copy()
         b = env.start_hand()[3]                    # bucket of this hand
         if cards:
             n = len(cards)

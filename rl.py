@@ -20,8 +20,14 @@ Algorithm (every-visit Monte Carlo control):
        with alpha = max(1/N[s,a], ALPHA_MIN): a plain average at first, then a
        small fixed step so returns from the early, very random phase fade out.
 
-  A state can't repeat within one hand (hitting always raises the total),
-  so every-visit and first-visit Monte Carlo are the same thing here.
+  A state cannot repeat within one hand because the hard sum
+(counting all aces as 1) strictly increases with each draw.
+The displayed total may decrease when an ace changes from
+11 to 1, but the combination of total and usable_ace still
+uniquely determines the hard sum.
+
+Therefore, every-visit and first-visit Monte Carlo are
+equivalent within a hand for this state representation.
 
 Run: python rl.py   -> saves rl_policy.json, learning_curve.csv, learning_curve.png
 """

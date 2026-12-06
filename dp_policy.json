@@ -1712,7 +1712,7 @@
   "usable_ace": false,
   "upcard": 2,
   "bucket": 1,
-  "action": "S"
+  "action": "H"
  },
  {
   "total": 12,
@@ -2083,7 +2083,7 @@
   "usable_ace": false,
   "upcard": 4,
   "bucket": 0,
-  "action": "S"
+  "action": "H"
  },
  {
   "total": 13,
@@ -2440,7 +2440,7 @@
   "usable_ace": false,
   "upcard": 7,
   "bucket": 0,
-  "action": "S"
+  "action": "H"
  },
  {
   "total": 14,
@@ -3112,7 +3112,7 @@
   "usable_ace": false,
   "upcard": 7,
   "bucket": 0,
-  "action": "S"
+  "action": "H"
  },
  {
   "total": 16,
@@ -3133,7 +3133,7 @@
   "usable_ace": false,
   "upcard": 8,
   "bucket": 0,
-  "action": "S"
+  "action": "H"
  },
  {
   "total": 16,
@@ -3168,7 +3168,7 @@
   "usable_ace": false,
   "upcard": 9,
   "bucket": 2,
-  "action": "H"
+  "action": "S"
  },
  {
   "total": 16,
@@ -3469,7 +3469,7 @@
   "usable_ace": false,
   "upcard": 8,
   "bucket": 0,
-  "action": "S"
+  "action": "H"
  },
  {
   "total": 17,
