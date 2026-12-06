@@ -67,10 +67,24 @@ def draw_table(ax, policy, bucket, title, mark_low_visits=False):
         ax.text(4.5, y + 0.5, label, ha="center", va="center", fontsize=8, style="italic")
         y += 1
         for total in rows:
-            if soft:   # e.g. "17" with "A+6" underneath (A+A for soft 12)
-                ax.text(0.5, y + 0.38, str(total), ha="center", va="center",
+            if soft:
+                examples = {
+                    12: "A+A",
+                    13: "A+2",
+                    14: "A+3",
+                    15: "A+4",
+                    16: "A+2+3",
+                    17: "A+2+4",
+                    18: "A+7",
+                    19: "A+8",
+                    20: "A+9",
+                    21: "A+10"
+                }
+                ax.text(0.5, y + 0.38, str(total),
+                        ha="center", va="center",
                         fontsize=9, fontweight="bold")
-                ax.text(0.5, y + 0.8, "A+A" if total == 12 else f"A+{total - 11}",
+
+                ax.text(0.5, y + 0.8, examples[total],
                         ha="center", va="center", fontsize=5.5)
             else:
                 ax.text(0.5, y + 0.5, str(total), ha="center", va="center",
